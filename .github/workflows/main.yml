@@ -1,0 +1,46 @@
+name: Angular CI/CD Pipeline
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build_and_test:
+    name: Build and Test
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Set up Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+
+    - name: Install Dependencies
+      run: |
+        echo "## Install Dependencies Skipped"
+        echo "This project uses import maps and does not have a package.json."
+        echo "To enable dependency installation, a 'package.json' file is required."
+        # npm install
+
+    - name: Lint Application
+      run: |
+        echo "## Linting Skipped"
+        echo "To enable linting, a 'package.json' with a linter (e.g., ESLint) and a lint script is required."
+        # npm run lint
+
+    - name: Run Tests
+      run: |
+        echo "## Testing Skipped"
+        echo "To enable testing, a 'package.json' with a test runner (e.g., Jest/Jasmine) and a test script is required."
+        # npm run test -- --no-watch --browsers=ChromeHeadless
+
+    - name: Build Application
+      run: |
+        echo "## Build Skipped"
+        echo "To enable a build process, 'package.json' with Angular CLI and a 'tsconfig.json' are required."
+        # npm run build -- --configuration production

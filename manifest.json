@@ -1,0 +1,27 @@
+{
+  "name": "EvalionVertex",
+  "short_name": "Evalion",
+  "description": "An AI-powered interview evaluation web app to help you practice and master your skills.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#010A1A",
+  "theme_color": "#010A1A",
+  "icons": [
+    {
+      "src": "https://aistudio.google.com/app/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "https://aistudio.google.com/app/assets/favicon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://aistudio.google.com/app/assets/favicon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
